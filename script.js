@@ -11,12 +11,14 @@ const backButton = document.querySelector("#back-button");
 function openList() {
     cardPage.hidden = true;
     listPage.hidden = false;
+    listPage.classList.add("fade-in");
     console.log("openList ran");
 }
 
 function backToCard() {
     cardPage.hidden = false;
     listPage.hidden = true;
+    cardPage.classList.add("fade-in");
     console.log("backToCard ran");
 }
 

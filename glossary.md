@@ -25,3 +25,8 @@ Add each day's new words here, in your own words.
 - **Hidden**: An HTML attribute that hides an element completely (**<div id="list-page" hidden>**).
 - **.hidden**: The JS property that hides (true) or shows (false). Shown on openList (**cardPage.hidden listPage.hidden**).
 - **Boolean Attribute**: An attribute with no value; Writing it switches it on (**cardPage.hidden = true; listPage.hidden = false;**).
+
+## Friday, December 18th (Javascript - Completed December 11th, 2026)
+- **@keyframes**: Describes an animation; start (**from**) to end (**to**). 
+- **Opacity**: How see-through something is; 0 is invisible, 1 is solid (**from { opacity: 0; }, to { opacity: 1; }**).
+- **classList.add**: Adds or sticks to one or more HTML attributes (**listPage.classList.add("fade-in"), cardPage.classList.add("fade-in")**).
