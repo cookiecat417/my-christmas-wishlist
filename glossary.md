@@ -20,3 +20,8 @@ Add each day's new words here, in your own words.
 - **Element Selector**: A tag name like **button** that styles every one of them (** **).
 - **List-style**: Controls the bullets on a list (**e.g: unordered lists use bulletpoints, ordered lists use numbers**).
 - **Border-bottom**: A border on the bottom side only.
+
+## Thursday, December 17th (Javascript - Completed December 11th, 2026)
+- **Hidden**: An HTML attribute that hides an element completely (**<div id="list-page" hidden>**).
+- **.hidden**: The JS property that hides (true) or shows (false). Shown on openList (**cardPage.hidden listPage.hidden**).
+- **Boolean Attribute**: An attribute with no value; Writing it switches it on (**cardPage.hidden = true; listPage.hidden = false;**).
