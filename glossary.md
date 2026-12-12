@@ -15,3 +15,8 @@ Add each day's new words here, in your own words.
 - **Gradient**: Two colors blending into each other (**linear-gradient(#1f5fa8, #9ccbee)**).
 - **rgba**: A see-through color; the last number is how solid it is (**rgba(255, 255, 255, 0.15)**).
 - **hex-code**: A color written as # plus 6 characters (**#00000**).
+
+## Wednesday, December 16th (CSS - Completed December 11th, 2026)
+- **Element Selector**: A tag name like **button** that styles every one of them (** **).
+- **List-style**: Controls the bullets on a list (**e.g: unordered lists use bulletpoints, ordered lists use numbers**).
+- **Border-bottom**: A border on the bottom side only.
