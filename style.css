@@ -1,0 +1,41 @@
+/* My Christmas Wishlist: style.css */
+
+/* ----- Page 1: The Card (December 11th, 2026) ----- */ 
+body {
+    background-color: lightblue;
+    background: linear-gradient(#1f5fa8, #9ccbee);
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-family: "Mountains of Christmas", cursive;
+    font-size: 72px;
+}
+
+h2 {
+    font-family: "Mountains of Christmas", cursive;
+    font-size: 40px;
+}
+
+.hero {
+    padding: 60px 20px 0;
+}
+
+.about {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 24px;
+    border-radius: 16px;
+    max-width: 600px;
+    margin: 40px auto;
+}
+
+/* ----- Page 2: The List ----- */
+
+
+/* ----- The Wish Box ----- */
+
+
+/* Animations ----- */

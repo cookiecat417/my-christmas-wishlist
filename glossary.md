@@ -6,7 +6,12 @@ Add each day's new words here, in your own words.
 - **Script Tag**: The HTML line that runs a JS file; It sits at the very bottom of the body tag (**<script src="script.js"></script>**). 
 -  **Comment**: A note for people that the browser skips over; Every file has a different sort of comment (**<!-- Comments like this! (HTML) -->, /*-- Or this! (CSS) --*/, // Even this! (JS)**).
 
-## Monday (HTML - Completed December 11th, 2026)
+## Monday, December 14th (HTML - Completed December 11th, 2026)
 - **Div**: A plain box that holds things together (** **).
 - **ul / li**: A list (**ul stands for unordered list**) and one list item (**li stands for list item**) in it.
 - **Reused Class**: A class many elements share, so they share CSS. 
+
+## Tuesday, December 15th (CSS - Completed December 11th, 2026)
+- **Gradient**: Two colors blending into each other (**linear-gradient(#1f5fa8, #9ccbee)**).
+- **rgba**: A see-through color; the last number is how solid it is (**rgba(255, 255, 255, 0.15)**).
+- **hex-code**: A color written as # plus 6 characters (**#00000**).
